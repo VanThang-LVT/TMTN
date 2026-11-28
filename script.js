@@ -4,8 +4,8 @@
 
 // CẤU HÌNH THỜI GIAN LỄ TỐT NGHIỆP CỦA BẠN (Năm, Tháng-1, Ngày, Giờ, Phút)
 // Lưu ý: Tháng trong JavaScript bắt đầu từ 0 (0 = Tháng 1, 11 = Tháng 12)
-// Cập nhật theo thông tin: 09:00 AM ngày 04/12/2026
-const GRADUATION_DATE = new Date(2026, 11, 4, 9, 0, 0);
+// Cập nhật theo thông tin: 09:30 AM ngày 04/12/2026
+const GRADUATION_DATE = new Date(2026, 11, 4, 9, 30, 0);
 
 // 1. Đồng hồ đếm ngược (Countdown)
 function updateCountdown() {
