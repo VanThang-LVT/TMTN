@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Mời Lễ Tốt Nghiệp - Graduation Invitation</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Floating Elements -->
+    <div class="bg-decorations">
+        <span class="bubble">🎓</span>
+        <span class="bubble">✨</span>
+        <span class="bubble">📜</span>
+        <span class="bubble">🌸</span>
+        <span class="bubble">🎓</span>
+        <span class="bubble">💐</span>
+    </div>
+
+
+    <div class="container">
+        <!-- Hero Card -->
+        <header class="card hero-card">
+            <div class="sub-badge">GRADUATION INVITATION</div>
+            <h1 class="main-title">Lễ Tốt Nghiệp</h1>
+            <p class="school-name">TRƯỜNG ĐẠI HỌC CÔNG NGHỆ SÀI GÒN</p>
+            
+            <div class="avatar-wrapper">
+                <div class="avatar-ring">
+                    <!-- THAY ĐỔI ẢNH CỦA BẠN TẠI ĐÂY -->
+                    <img src="anh.png" alt="Lương Văn Thắng - Lễ Tốt Nghiệp" id="gradPhoto">
+                </div>
+                <div class="cap-badge">🎓</div>
+            </div>
+
+            <!-- TÊN VÀ CHUYÊN NGÀNH CỦA BẠN -->
+            <h2 class="graduate-name">LƯƠNG VĂN THẮNG</h2>
+            <p class="graduate-degree">Kỹ Sư Công nghệ Thông tin</p>
+
+            <button class="celebrate-btn" id="confettiBtn">
+                <i class="fa-solid fa-champagne-glasses"></i> Cùng Chúc Mừng Nào! 🎉
+            </button>
+        </header>
+
+        <!-- Thư Mời Gửi Bạn Thân -->
+        <section class="card letter-card">
+            <div class="card-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <h3 class="section-title">Thân Gửi Bạn Của Tôi,</h3>
+            
+            <div class="letter-content">
+                <p>
+                    Sau bao năm tháng nỗ lực miệt mài cùng những đêm chạy deadline không ngủ, cuối cùng chuyến tàu thanh xuân giảng đường của mình cũng đã cập bến đỗ ý nghĩa nhất: <strong>Ngày Lễ Tốt Nghiệp!</strong>
+                </p>
+                <p>
+                    Hành trình này sẽ không thể trọn vẹn và đẹp đẽ đến thế nếu thiếu đi sự đồng hành, những nụ cười và sự chia sẻ từ những người bạn thân thương.
+                </p>
+                <div class="quote-box">
+                    “Sự hiện diện và những cái ôm, lời chúc từ bạn chính là món quà quý giá nhất đối với mình trong ngày đặc biệt này.”
+                </div>
+                <p>
+                    Rất mong bạn sẽ bớt chút thời gian đến chung vui, chụp cùng mình vài tấm hình lưu giữ khoảnh khắc thanh xuân rực rỡ này nhé! ❤️
+                </p>
+            </div>
+        </section>
+
+        <!-- Thời Gian & Đếm Ngược -->
+        <section class="card time-card">
+            <div class="card-icon"><i class="fa-regular fa-calendar-check"></i></div>
+            <h3 class="section-title">Thời Gian Tổ Chức</h3>
+            
+            <div class="event-time-highlight">
+                <div class="time-item">
+                    <span class="time-label">GIỜ GẶP MẶT</span>
+                    <span class="time-value">09:00 AM</span>
+                </div>
+                <div class="divider"></div>
+                <div class="time-item">
+                    <span class="time-label">NGÀY TỔ CHỨC</span>
+                    <span class="time-value">04 / 12 / 2026</span>
+                </div>
+                
+            </div>
+
+            <!-- Đồng hồ đếm ngược -->
+            <div class="countdown-section">
+                <h4>ĐẾM NGƯỢC TỚI GIỜ G</h4>
+                <div class="countdown-grid" id="countdown">
+                    <div class="count-box">
+                        <span class="count-num" id="days">00</span>
+                        <span class="count-text">Ngày</span>
+                    </div>
+                    <div class="count-box">
+                        <span class="count-num" id="hours">00</span>
+                        <span class="count-text">Giờ</span>
+                    </div>
+                    <div class="count-box">
+                        <span class="count-num" id="minutes">00</span>
+                        <span class="count-text">Phút</span>
+                    </div>
+                    <div class="count-box">
+                        <span class="count-num" id="seconds">00</span>
+                        <span class="count-text">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nút thêm vào Google Calendar -->
+            <div class="calendar-btn-wrap">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lễ+Tốt+Nghiệp+Của+Lương+Văn+Thắng&dates=20261204T090000/20261204T120000&ctz=Asia/Ho_Chi_Minh&details=Tham+dự+lễ+tốt+nghiệp+chung+vui+cùng+bạn+thân!&location=Trường+Đại+Học+Công+Nghệ+Sài+Gòn+-+180+Cao+Lỗ+Quận+8" 
+                   target="_blank" class="calendar-btn">
+                    <i class="fa-regular fa-calendar-plus"></i> Thêm vào Lịch Google
+                </a>
+            </div>
+        </section>
+
+        <!-- Địa Điểm & Bản Đồ Google Maps -->
+        <section class="card location-card">
+            <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3 class="section-title">Địa Điểm Tổ Chức</h3>
+            
+            <div class="venue-info">
+                <h4>Khuôn Viên - Trường Đại Học Công Nghệ Sài Gòn</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 180 Cao Lỗ, Phường 4, Quận 8, TP. Hồ Chí Minh</p>
+                <div class="venue-note">
+                    <i class="fa-solid fa-circle-info"></i> Bạn có thể gửi xe tại bãi xe của trường qua cổng đường Phạm Nhữ Tăng hoặc cổng đường Nguyễn Thị Mười nha!
+                </div>
+            </div>
+
+            <!-- Bản đồ Google Maps nhúng -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.954067343632!2d106.6752572!3d10.7380025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f62a90e5dbd%3A0x674d5126513db295!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBDw7RuZyBuZ2jhu4cgU8OgaSBHw7Ju!5e0!3m2!1svi!2s!4v1717000000000!5m2!1svi!2s" 
+                    width="100%" 
+                    height="280" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <!-- Nút bấm chuyển hướng sang Google Maps trên điện thoại / máy tính -->
+            <a href="https://www.google.com/maps/place/Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+ngh%E1%BB%87+S%C3%A0i+G%C3%B2n/@10.7380025,106.6752572,17z/data=!3m1!4b1!4m6!3m5!1s0x31752f62a90e5dbd:0x674d5126513db295!8m2!3d10.7379972!4d106.6778321!16s%2Fm%2F02x4g7t?hl=vi" target="_blank" class="action-btn map-btn">
+                <i class="fa-solid fa-diamond-turn-right"></i>
+                <span>Xem Vị Trí & Chỉ Đường (Google Maps)</span>
+            </a>
+        </section>
+
+        <!-- Thông Tin Liên Hệ Của Bạn -->
+        <section class="card contact-card">
+            <div class="card-icon"><i class="fa-solid fa-address-book"></i></div>
+            <h3 class="section-title">Liên Hệ Cho Mình Nhé!</h3>
+            <p class="contact-subtitle">Nếu đến trường mà không tìm thấy vị trí hoặc muốn mình chạy ra đón, cứ gọi ngay nhé:</p>
+
+            <div class="contact-grid">
+                <!-- Số điện thoại -->
+                <a href="tel:0372036292" class="contact-item tel">
+                    <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="contact-details">
+                        <span class="contact-type">Gọi Điện Thoại</span>
+                        <span class="contact-val">0372 036 292</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+
+                <!-- Zalo -->
+                <a href="https://zalo.me/0372036292" target="_blank" class="contact-item zalo">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 48 48" width="24" height="24">
+                            <path fill="#0068FF" d="M24 4C13 4 4 12.1 4 22c0 5.4 2.7 10.3 7.1 13.6-.3 2.5-1.5 5.5-3.3 7.6 3.9-.4 8-2.2 10.6-4.2 1.8.6 3.7.9 5.6.9 11 0 20-8.1 20-18S35 4 24 4z"/>
+                            <text x="24" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Zalo</text>
+                        </svg>
+                    </div>
+                    <div class="contact-details">
+                        <span class="contact-type">Nhắn Tin Zalo</span>
+                        <span class="contact-val">0372 036 292</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/vanthang.luong.560" target="_blank" class="contact-item fb">
+                    <div class="contact-icon"><i class="fa-brands fa-facebook"></i></div>
+                    <div class="contact-details">
+                        <span class="contact-type">Facebook</span>
+                        <span class="contact-val">Lương Văn Thắng</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+
+                <!-- Instagram (Tùy chọn) -->
+                <a href="https://www.instagram.com/vanthang.luong.1301/" target="_blank" class="contact-item insta">
+                    <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="contact-details">
+                        <span class="contact-type">Instagram</span>
+                        <span class="contact-val">Lương Văn Thắng</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Xác Nhận Tham Dự (RSVP Nhanh) -->
+        <section class="card rsvp-card">
+            <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+            <h3 class="section-title">Hẹn Gặp Bạn Nhé!</h3>
+            <p>Hãy gửi 1 lời nhắn hoặc bấm nút dưới đây để báo cho mình biết bạn sẽ ghé nhé!</p>
+            <div class="rsvp-actions">
+                <a href="https://zalo.me/0372036292" target="_blank" class="rsvp-btn primary">
+                    <i class="fa-regular fa-circle-check"></i> Chắc Chắn Mình Sẽ Đến!
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with Lương Văn Thắng for my best friends</p>
+            <p class="copyright">© 2026 - Lễ Tốt Nghiệp </p>
+        </footer>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
